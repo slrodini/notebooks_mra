@@ -1,0 +1,980 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 15.0' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[     38976,        972]
+NotebookOptionsPosition[     36266,        920]
+NotebookOutlinePosition[     36668,        936]
+CellTagsIndexPosition[     36625,        933]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"u1", "=", 
+   RowBox[{"{", 
+    RowBox[{"0.27", ",", " ", 
+     RowBox[{"-", "0.15"}], ",", 
+     RowBox[{"-", 
+      SqrtBox[
+       RowBox[{"1", "-", 
+        SuperscriptBox["0.27", "2"], "-", 
+        SuperscriptBox["0.15", "2"]}]]}]}], "}"}]}], ";"}]], "Input",
+ CellChangeTimes->{{4.005834351958652*^9, 4.0058343891772404`*^9}, 
+   4.005834889670494*^9},
+ CellLabel->"In[58]:=",ExpressionUUID->"d2ed0716-4d22-4169-9be6-c69c4dc5c117"],
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"\[Theta]", "=", 
+   RowBox[{"ArcCos", "[", 
+    RowBox[{"u1", "[", 
+     RowBox[{"[", "3", "]"}], "]"}], "]"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"\[Phi]", "=", 
+   RowBox[{"ArcSin", "[", 
+    FractionBox[
+     RowBox[{"u1", "[", 
+      RowBox[{"[", "2", "]"}], "]"}], 
+     RowBox[{"Sin", "[", "\[Theta]", "]"}]], "]"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"\[Psi]", "=", 
+   FractionBox["\[Pi]", "4"]}], ";"}]}], "Input",
+ CellChangeTimes->{{4.00583441113405*^9, 4.0058344438578815`*^9}, {
+  4.0058344966342144`*^9, 4.0058344996459985`*^9}, {4.0058757040085163`*^9, 
+  4.005875709944201*^9}},
+ CellLabel->"In[59]:=",ExpressionUUID->"62024bd0-44a7-49eb-be0e-95cf52d140cf"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"{", 
+   RowBox[{
+    RowBox[{
+     RowBox[{"Cos", "[", "\[Phi]", "]"}], 
+     RowBox[{"Sin", "[", "\[Theta]", "]"}]}], ",", 
+    RowBox[{
+     RowBox[{"Sin", "[", "\[Phi]", "]"}], 
+     RowBox[{"Sin", "[", "\[Theta]", "]"}]}], ",", 
+    RowBox[{"Cos", "[", "\[Theta]", "]"}]}], "}"}], "-", "u1"}]], "Input",
+ CellChangeTimes->{{4.005834452452281*^9, 4.0058344725374455`*^9}},
+ CellLabel->"In[62]:=",ExpressionUUID->"3a4a86da-6a7d-4d61-9688-a5054b3aad89"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+   RowBox[{"-", "2.220446049250313`*^-16"}], ",", "0.`", ",", "0.`"}], 
+  "}"}]], "Output",
+ CellChangeTimes->{4.0058344728265877`*^9, 4.005834506573048*^9, 
+  4.0058348925311146`*^9, 4.005835329307021*^9, 4.0058733324430437`*^9, 
+  4.005875745524461*^9},
+ CellLabel->"Out[62]=",ExpressionUUID->"72baeec6-fe27-4ba9-9c88-47ff8e19dfed"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData["u1"], "Input",
+ CellChangeTimes->{{4.0058346117305512`*^9, 4.00583461179389*^9}},
+ CellLabel->"In[63]:=",ExpressionUUID->"36eafa6c-6280-4c63-9075-87f94e4c36e6"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{"0.27`", ",", 
+   RowBox[{"-", "0.15`"}], ",", 
+   RowBox[{"-", "0.9511046209539727`"}]}], "}"}]], "Output",
+ CellChangeTimes->{4.0058346120505943`*^9, 4.005835329336053*^9, 
+  4.005873333169559*^9, 4.0058757455520763`*^9},
+ CellLabel->"Out[63]=",ExpressionUUID->"e97009cd-87cf-4b2a-a457-f3afc407c9b2"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"RotationMatrix", "[", 
+   RowBox[{"\[Phi]", ",", 
+    RowBox[{"{", 
+     RowBox[{"0", ",", "0", ",", "1"}], "}"}]}], "]"}], ".", 
+  RowBox[{"RotationMatrix", "[", 
+   RowBox[{"\[Theta]", ",", 
+    RowBox[{"{", 
+     RowBox[{"0", ",", "1", ",", "0"}], "}"}]}], "]"}], ".", 
+  RowBox[{"{", 
+   RowBox[{"0", ",", "0", ",", "1"}], "}"}]}]], "Input",
+ CellChangeTimes->{{4.005834546435725*^9, 4.005834618099117*^9}},
+ CellLabel->"In[64]:=",ExpressionUUID->"1b3736ae-4475-402c-8473-a7ed1f31bb84"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{"0.2699999999999998`", ",", 
+   RowBox[{"-", "0.15`"}], ",", 
+   RowBox[{"-", "0.9511046209539727`"}]}], "}"}]], "Output",
+ CellChangeTimes->{{4.00583456557613*^9, 4.0058346182831993`*^9}, 
+   4.0058353293519883`*^9, 4.005873333928506*^9, 4.0058757455631237`*^9},
+ CellLabel->"Out[64]=",ExpressionUUID->"5b8bfd6b-8cad-4631-9cf0-f820e454c7de"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"u2", "=", 
+  RowBox[{
+   RowBox[{"RotationMatrix", "[", 
+    RowBox[{"\[Phi]", ",", 
+     RowBox[{"{", 
+      RowBox[{"0", ",", "0", ",", "1"}], "}"}]}], "]"}], ".", 
+   RowBox[{"RotationMatrix", "[", 
+    RowBox[{"\[Theta]", ",", 
+     RowBox[{"{", 
+      RowBox[{"0", ",", "1", ",", "0"}], "}"}]}], "]"}], ".", 
+   RowBox[{"RotationMatrix", "[", 
+    RowBox[{"\[Psi]", ",", 
+     RowBox[{"{", 
+      RowBox[{"0", ",", "0", ",", "1"}], "}"}]}], "]"}], ".", 
+   RowBox[{"{", 
+    RowBox[{"0", ",", "1", ",", "0"}], "}"}]}]}]], "Input",
+ CellChangeTimes->{{4.005873349799275*^9, 4.0058733586324577`*^9}, {
+  4.005875718299941*^9, 4.005875718965479*^9}},
+ CellLabel->"In[65]:=",ExpressionUUID->"9afa5f94-5973-41ea-8466-a32ce7c78576"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{
+  "0.9313006118597107`", ",", "0.2915118699979957`", ",", 
+   "0.2184032966784154`"}], "}"}]], "Output",
+ CellChangeTimes->{
+  4.005873360119257*^9, {4.005875719311488*^9, 4.005875745573999*^9}},
+ CellLabel->"Out[65]=",ExpressionUUID->"cd433ec7-34d4-4796-b6dd-85f69a0add8b"]
+}, Open  ]],
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"matrixZYZlab", "[", "t_", "]"}], ":=", 
+  RowBox[{"Piecewise", "[", 
+   RowBox[{"{", "\[IndentingNewLine]", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{"IdentityMatrix", "[", "3", "]"}], ",", " ", 
+       RowBox[{"t", "<", "0"}]}], "}"}], ",", "\[IndentingNewLine]", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{"RotationMatrix", "[", 
+        RowBox[{
+         RowBox[{"t", " ", "\[Psi]"}], ",", 
+         RowBox[{"{", 
+          RowBox[{"0", ",", "0", ",", "1"}], "}"}]}], "]"}], ",", " ", 
+       RowBox[{"0", "<=", "t", "<", "1"}]}], "}"}], ",", 
+     "\[IndentingNewLine]", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"RotationMatrix", "[", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"(", 
+            RowBox[{"t", "-", "1"}], ")"}], "\[Theta]"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"0", ",", "1", ",", "0"}], "}"}]}], "]"}], ".", 
+        RowBox[{"RotationMatrix", "[", 
+         RowBox[{"\[Psi]", ",", 
+          RowBox[{"{", 
+           RowBox[{"0", ",", "0", ",", "1"}], "}"}]}], "]"}]}], ",", " ", 
+       RowBox[{"1", "<=", "t", "<", "2"}]}], "}"}], ",", 
+     "\[IndentingNewLine]", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"RotationMatrix", "[", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"(", 
+            RowBox[{"t", "-", "2"}], ")"}], "\[Phi]"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"0", ",", "0", ",", "1"}], "}"}]}], "]"}], ".", 
+        RowBox[{"RotationMatrix", "[", 
+         RowBox[{"\[Theta]", ",", 
+          RowBox[{"{", 
+           RowBox[{"0", ",", "1", ",", "0"}], "}"}]}], "]"}], ".", 
+        RowBox[{"RotationMatrix", "[", 
+         RowBox[{"\[Psi]", ",", 
+          RowBox[{"{", 
+           RowBox[{"0", ",", "0", ",", "1"}], "}"}]}], "]"}]}], ",", " ", 
+       RowBox[{"2", "<=", "t", "<", "3"}]}], "}"}], ",", 
+     "\[IndentingNewLine]", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"RotationMatrix", "[", 
+         RowBox[{"\[Phi]", ",", 
+          RowBox[{"{", 
+           RowBox[{"0", ",", "0", ",", "1"}], "}"}]}], "]"}], ".", 
+        RowBox[{"RotationMatrix", "[", 
+         RowBox[{"\[Theta]", ",", 
+          RowBox[{"{", 
+           RowBox[{"0", ",", "1", ",", "0"}], "}"}]}], "]"}], ".", 
+        RowBox[{"RotationMatrix", "[", 
+         RowBox[{"\[Psi]", ",", 
+          RowBox[{"{", 
+           RowBox[{"0", ",", "0", ",", "1"}], "}"}]}], "]"}]}], ",", 
+       RowBox[{"t", ">=", "3"}]}], "}"}]}], "\[IndentingNewLine]", "}"}], 
+   "]"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"rotationAxisLab", "[", "t_", "]"}], ":=", 
+  RowBox[{"Which", "[", 
+   RowBox[{
+    RowBox[{"t", "<=", "1"}], ",", 
+    RowBox[{"{", 
+     RowBox[{"0", ",", "0", ",", "1"}], "}"}], ",", 
+    RowBox[{"t", "<=", "2"}], ",", 
+    RowBox[{"{", 
+     RowBox[{"0", ",", "1", ",", "0"}], "}"}], ",", "True", ",", 
+    RowBox[{"{", 
+     RowBox[{"0", ",", "0", ",", "1"}], "}"}]}], 
+   "]"}]}], "\[IndentingNewLine]"}], "Input",
+ CellChangeTimes->{{4.005873126509572*^9, 4.005873130814345*^9}, {
+  4.0058731792670813`*^9, 4.005873203562777*^9}, {4.005873271242124*^9, 
+  4.005873328886191*^9}, {4.005873375803853*^9, 4.00587345201964*^9}, {
+  4.005873527372477*^9, 4.0058735472537327`*^9}, {4.0058736682492533`*^9, 
+  4.0058736685029583`*^9}, {4.005873737098998*^9, 4.005873737353552*^9}, {
+  4.0058741173155117`*^9, 4.005874169350114*^9}, {4.0058757219471617`*^9, 
+  4.005875729457964*^9}},
+ CellLabel->"In[66]:=",ExpressionUUID->"231a00d1-b6b0-44fa-b901-796637fce52d"],
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"matrixZYZIntrinsic", "[", "t_", "]"}], ":=", 
+  RowBox[{"Piecewise", "[", 
+   RowBox[{"{", "\[IndentingNewLine]", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{"IdentityMatrix", "[", "3", "]"}], ",", 
+       RowBox[{"t", "<", "0"}]}], "}"}], ",", "\[IndentingNewLine]", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{"RotationMatrix", "[", 
+        RowBox[{
+         RowBox[{"t", " ", "\[Phi]"}], ",", 
+         RowBox[{"{", 
+          RowBox[{"0", ",", "0", ",", "1"}], "}"}]}], "]"}], ",", 
+       RowBox[{"0", "<=", "t", "<", "1"}]}], "}"}], ",", 
+     "\[IndentingNewLine]", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"RotationMatrix", "[", 
+         RowBox[{"\[Phi]", ",", 
+          RowBox[{"{", 
+           RowBox[{"0", ",", "0", ",", "1"}], "}"}]}], "]"}], ".", 
+        RowBox[{"RotationMatrix", "[", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"(", 
+            RowBox[{"t", "-", "1"}], ")"}], " ", "\[Theta]"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"0", ",", "1", ",", "0"}], "}"}]}], "]"}]}], ",", 
+       RowBox[{"1", "<=", "t", "<", "2"}]}], "}"}], ",", 
+     "\[IndentingNewLine]", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"RotationMatrix", "[", 
+         RowBox[{"\[Phi]", ",", 
+          RowBox[{"{", 
+           RowBox[{"0", ",", "0", ",", "1"}], "}"}]}], "]"}], ".", 
+        RowBox[{"RotationMatrix", "[", 
+         RowBox[{"\[Theta]", ",", 
+          RowBox[{"{", 
+           RowBox[{"0", ",", "1", ",", "0"}], "}"}]}], "]"}], ".", 
+        RowBox[{"RotationMatrix", "[", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"(", 
+            RowBox[{"t", "-", "2"}], ")"}], " ", "\[Psi]"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"0", ",", "0", ",", "1"}], "}"}]}], "]"}]}], ",", 
+       RowBox[{"2", "<=", "t", "<", "3"}]}], "}"}], ",", 
+     "\[IndentingNewLine]", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"RotationMatrix", "[", 
+         RowBox[{"\[Phi]", ",", 
+          RowBox[{"{", 
+           RowBox[{"0", ",", "0", ",", "1"}], "}"}]}], "]"}], ".", 
+        RowBox[{"RotationMatrix", "[", 
+         RowBox[{"\[Theta]", ",", 
+          RowBox[{"{", 
+           RowBox[{"0", ",", "1", ",", "0"}], "}"}]}], "]"}], ".", 
+        RowBox[{"RotationMatrix", "[", 
+         RowBox[{"\[Psi]", ",", 
+          RowBox[{"{", 
+           RowBox[{"0", ",", "0", ",", "1"}], "}"}]}], "]"}]}], ",", 
+       RowBox[{"t", ">=", "3"}]}], "}"}]}], "\[IndentingNewLine]", "}"}], 
+   "]"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"rotationAxisIntrinsic", "[", "t_", "]"}], ":=", 
+  RowBox[{"Which", "[", 
+   RowBox[{
+    RowBox[{"t", "<", "1"}], ",", 
+    RowBox[{"{", 
+     RowBox[{"0", ",", "0", ",", "1"}], "}"}], ",", 
+    RowBox[{"t", "<", "2"}], ",", 
+    RowBox[{
+     RowBox[{"RotationMatrix", "[", 
+      RowBox[{"\[Phi]", ",", 
+       RowBox[{"{", 
+        RowBox[{"0", ",", "0", ",", "1"}], "}"}]}], "]"}], ".", 
+     RowBox[{"{", 
+      RowBox[{"0", ",", "1", ",", "0"}], "}"}]}], ",", "True", ",", "u1"}], 
+   "]"}]}]}], "Input",
+ CellChangeTimes->{{4.0058738273010197`*^9, 4.005873854162764*^9}, {
+  4.005874119031973*^9, 4.005874129494816*^9}, {4.005875732766694*^9, 
+  4.005875734082532*^9}, {4.005875874456479*^9, 
+  4.005875876964169*^9}},ExpressionUUID->"72a21880-05a0-481c-aa80-\
+b081bac3eceb"],
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"matrixCustom", "[", "t_", "]"}], ":=", 
+  RowBox[{"Piecewise", "[", 
+   RowBox[{"{", "\[IndentingNewLine]", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{"IdentityMatrix", "[", "3", "]"}], ",", " ", 
+       RowBox[{"t", "<", "0"}]}], "}"}], ",", "\[IndentingNewLine]", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{"RotationMatrix", "[", 
+        RowBox[{
+         RowBox[{"t", " ", "\[Theta]"}], ",", 
+         RowBox[{"{", 
+          RowBox[{"0", ",", "1", ",", "0"}], "}"}]}], "]"}], ",", " ", 
+       RowBox[{"0", "<=", "t", "<", "1"}]}], "}"}], ",", 
+     "\[IndentingNewLine]", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"RotationMatrix", "[", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"(", 
+            RowBox[{"t", "-", "1"}], ")"}], "\[Phi]"}], ",", 
+          RowBox[{"{", 
+           RowBox[{"0", ",", "0", ",", "1"}], "}"}]}], "]"}], ".", 
+        RowBox[{"RotationMatrix", "[", 
+         RowBox[{"\[Theta]", ",", 
+          RowBox[{"{", 
+           RowBox[{"0", ",", "1", ",", "0"}], "}"}]}], "]"}]}], ",", " ", 
+       RowBox[{"1", "<=", "t", "<", "2"}]}], "}"}], ",", 
+     "\[IndentingNewLine]", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"RotationMatrix", "[", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"(", 
+            RowBox[{"t", "-", "2"}], ")"}], "\[Psi]"}], ",", "u1"}], "]"}], ".", 
+        RowBox[{"RotationMatrix", "[", 
+         RowBox[{"\[Phi]", ",", 
+          RowBox[{"{", 
+           RowBox[{"0", ",", "0", ",", "1"}], "}"}]}], "]"}], ".", 
+        RowBox[{"RotationMatrix", "[", 
+         RowBox[{"\[Theta]", ",", 
+          RowBox[{"{", 
+           RowBox[{"0", ",", "1", ",", "0"}], "}"}]}], "]"}]}], ",", " ", 
+       RowBox[{"2", "<=", "t", "<", "3"}]}], "}"}], ",", 
+     "\[IndentingNewLine]", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"RotationMatrix", "[", 
+         RowBox[{"\[Psi]", ",", "u1"}], "]"}], ".", 
+        RowBox[{"RotationMatrix", "[", 
+         RowBox[{"\[Phi]", ",", 
+          RowBox[{"{", 
+           RowBox[{"0", ",", "0", ",", "1"}], "}"}]}], "]"}], ".", 
+        RowBox[{"RotationMatrix", "[", 
+         RowBox[{"\[Theta]", ",", 
+          RowBox[{"{", 
+           RowBox[{"0", ",", "1", ",", "0"}], "}"}]}], "]"}]}], ",", 
+       RowBox[{"t", ">=", "3"}]}], "}"}]}], "\[IndentingNewLine]", "}"}], 
+   "]"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"rotationAxisCustom", "[", "t_", "]"}], ":=", 
+  RowBox[{"Which", "[", 
+   RowBox[{
+    RowBox[{"t", "<=", "1"}], ",", 
+    RowBox[{"{", 
+     RowBox[{"0", ",", "1", ",", "0"}], "}"}], ",", 
+    RowBox[{"t", "<=", "2"}], ",", 
+    RowBox[{"{", 
+     RowBox[{"0", ",", "0", ",", "1"}], "}"}], ",", "True", ",", "u1"}], 
+   "]"}]}]}], "Input",
+ CellChangeTimes->{{4.005873911022504*^9, 4.005873987268059*^9}, {
+  4.005874174518811*^9, 4.0058742094473257`*^9}, {4.005875654796283*^9, 
+  4.00587565759284*^9}, {4.005875736674238*^9, 4.005875738525935*^9}},
+ CellLabel->"In[70]:=",ExpressionUUID->"d22e6e6e-4cbe-44cf-9b5e-ecc626b096a0"],
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"matrix", "[", "t_", "]"}], ":=", 
+  RowBox[{"matrixCustom", "[", "t", "]"}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"rotAxis", "[", "t_", "]"}], ":=", 
+  RowBox[{"rotationAxisCustom", "[", "t", "]"}]}]}], "Input",
+ CellChangeTimes->{{4.005873990511854*^9, 4.005874001919497*^9}, {
+  4.0058742193098803`*^9, 4.005874232445683*^9}, {4.005874312299012*^9, 
+  4.005874317771946*^9}, {4.0058756631511507`*^9, 4.0058756735727158`*^9}},
+ CellLabel->"In[72]:=",ExpressionUUID->"d7d54997-37d5-425a-b392-1756a0f175be"],
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"pointLocation", "[", "t_", "]"}], ":=", 
+  RowBox[{
+   RowBox[{"matrix", "[", "t", "]"}], ".", 
+   RowBox[{"{", 
+    RowBox[{"0", ",", "0", ",", "1"}], "}"}]}]}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"pointLocation2", "[", "t_", "]"}], ":=", 
+  RowBox[{
+   RowBox[{"matrix", "[", "t", "]"}], ".", 
+   RowBox[{"{", 
+    RowBox[{"0", ",", "1", ",", "0"}], "}"}]}]}]}], "Input",
+ CellChangeTimes->{{4.0058349175055904`*^9, 4.005834979314728*^9}, {
+   4.005835054020226*^9, 4.005835069919835*^9}, {4.005835184559687*^9, 
+   4.005835261125674*^9}, 4.005835423243495*^9, {4.0058359534537067`*^9, 
+   4.0058359768053384`*^9}, {4.0058734584970007`*^9, 4.005873475229499*^9}},
+ CellLabel->"In[74]:=",ExpressionUUID->"c9d180a9-c38a-46aa-afd8-d3becbab149a"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"pointLocation", "[", 
+  RowBox[{"-", "0.2"}], "]"}]], "Input",
+ CellChangeTimes->{{4.005835409555333*^9, 4.0058354128747883`*^9}, {
+  4.005873511995226*^9, 4.005873541078019*^9}},
+ CellLabel->"In[76]:=",ExpressionUUID->"d1d084d9-a6b3-4d70-a91d-960df7b8ec43"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{"0", ",", "0", ",", "1"}], "}"}]], "Output",
+ CellChangeTimes->{{4.005835413108897*^9, 4.0058354253325677`*^9}, 
+   4.005873481221677*^9, {4.005873512273633*^9, 4.005873549639344*^9}, 
+   4.005875745611054*^9},
+ CellLabel->"Out[76]=",ExpressionUUID->"bf1c228b-6721-47ac-8ec1-c937bee0ac6b"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Animate", "[", "\[IndentingNewLine]", 
+  RowBox[{
+   RowBox[{"Graphics3D", "[", 
+    RowBox[{"{", "\[IndentingNewLine]", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{"Gray", ",", 
+        RowBox[{"Opacity", "[", "0.2", "]"}], ",", 
+        RowBox[{"Sphere", "[", 
+         RowBox[{
+          RowBox[{"{", 
+           RowBox[{"0", ",", "0", ",", "0"}], "}"}], ",", "1"}], "]"}]}], 
+       "}"}], ",", "\[IndentingNewLine]", 
+      RowBox[{"{", 
+       RowBox[{"Black", ",", 
+        RowBox[{"PointSize", "[", "Large", "]"}], ",", 
+        RowBox[{"Point", "[", 
+         RowBox[{"{", 
+          RowBox[{"0", ",", "0", ",", "0"}], "}"}], "]"}]}], "}"}], ",", 
+      "\[IndentingNewLine]", 
+      RowBox[{"{", 
+       RowBox[{"Red", ",", 
+        RowBox[{"PointSize", "[", "Large", "]"}], ",", 
+        RowBox[{"Point", "[", "u1", "]"}]}], "}"}], ",", 
+      "\[IndentingNewLine]", 
+      RowBox[{"{", 
+       RowBox[{"Blue", ",", 
+        RowBox[{"PointSize", "[", "Large", "]"}], ",", 
+        RowBox[{"Point", "[", "u2", "]"}]}], "}"}], ",", 
+      "\[IndentingNewLine]", 
+      RowBox[{"{", 
+       RowBox[{"Black", ",", 
+        RowBox[{"PointSize", "[", "Large", "]"}], ",", 
+        RowBox[{"Point", "[", 
+         RowBox[{"pointLocation2", "[", "t", "]"}], "]"}]}], "}"}], ",", 
+      "\[IndentingNewLine]", 
+      RowBox[{"{", 
+       RowBox[{"Black", ",", 
+        RowBox[{"PointSize", "[", "Large", "]"}], ",", 
+        RowBox[{"Point", "[", 
+         RowBox[{"pointLocation", "[", "t", "]"}], "]"}]}], "}"}], ",", 
+      "\[IndentingNewLine]", 
+      RowBox[{"{", 
+       RowBox[{"Black", ",", "Thick", ",", 
+        RowBox[{"Line", "[", 
+         RowBox[{"{", 
+          RowBox[{
+           RowBox[{"{", 
+            RowBox[{"0", ",", "0", ",", "0"}], "}"}], ",", 
+           RowBox[{"pointLocation2", "[", "t", "]"}]}], "}"}], "]"}]}], "}"}],
+       ",", "\[IndentingNewLine]", 
+      RowBox[{"{", 
+       RowBox[{"Black", ",", "Thick", ",", 
+        RowBox[{"Line", "[", 
+         RowBox[{"{", 
+          RowBox[{
+           RowBox[{"{", 
+            RowBox[{"0", ",", "0", ",", "0"}], "}"}], ",", 
+           RowBox[{"pointLocation", "[", "t", "]"}]}], "}"}], "]"}]}], "}"}], 
+      ",", "\[IndentingNewLine]", 
+      RowBox[{"{", 
+       RowBox[{"Black", ",", "Thick", ",", 
+        RowBox[{"Line", "[", 
+         RowBox[{"{", 
+          RowBox[{
+           RowBox[{"pointLocation2", "[", "t", "]"}], ",", 
+           RowBox[{"pointLocation", "[", "t", "]"}]}], "}"}], "]"}]}], 
+       "}"}]}], "\[IndentingNewLine]", "}"}], "]"}], "\[IndentingNewLine]", ",", 
+   RowBox[{"{", 
+    RowBox[{"t", ",", 
+     RowBox[{"-", "0.5"}], ",", "3.5"}], "}"}], ",", 
+   RowBox[{"AnimationRate", "->", "0.4"}], ",", 
+   RowBox[{"AnimationRunning", "->", "False"}]}], "]"}]], "Input",
+ CellChangeTimes->{{4.0058348613312006`*^9, 4.00583488084396*^9}, {
+   4.005834912741045*^9, 4.0058349407500696`*^9}, {4.0058349873553286`*^9, 
+   4.005835014026964*^9}, 4.005835073436833*^9, {4.005835270100224*^9, 
+   4.005835300740676*^9}, {4.005836052803379*^9, 4.005836107081896*^9}, {
+   4.005873490442848*^9, 4.0058734909780083`*^9}},
+ CellLabel->"In[77]:=",ExpressionUUID->"e5e1c6e1-3a09-4e85-a61a-67a54168463e"],
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`t$$ = 3.180162811279297, Typeset`show$$ = 
+    True, Typeset`bookmarkList$$ = {}, Typeset`bookmarkMode$$ = "Menu", 
+    Typeset`animator$$, Typeset`animvar$$ = 1, Typeset`name$$ = 
+    "\"untitled\"", Typeset`specs$$ = {{
+      Hold[$CellContext`t$$], -0.5, 3.5, ControlType -> Animator}}, 
+    Typeset`size$$ = {360., {192.49122050906345`, 198.11622050906345`}}, 
+    Typeset`update$$ = 0, Typeset`initDone$$, Typeset`skipInitDone$$ = True, 
+    Typeset`keyframeActionsQ$$ = False, Typeset`keyframeList$$ = {}}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, "Variables" :> {$CellContext`t$$ = -0.5}, 
+      "ControllerVariables" :> {}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$, Typeset`keyframeActionsQ$$, 
+        Typeset`keyframeList$$}, "Body" :> Graphics3D[{{Gray, 
+          Opacity[0.2], 
+          Sphere[{0, 0, 0}, 1]}, {Black, 
+          PointSize[Large], 
+          Point[{0, 0, 0}]}, {Red, 
+          PointSize[Large], 
+          Point[$CellContext`u1]}, {Blue, 
+          PointSize[Large], 
+          Point[$CellContext`u2]}, {Black, 
+          PointSize[Large], 
+          Point[
+           $CellContext`pointLocation2[$CellContext`t$$]]}, {Black, 
+          PointSize[Large], 
+          Point[
+           $CellContext`pointLocation[$CellContext`t$$]]}, {Black, Thick, 
+          Line[{{0, 0, 0}, 
+            $CellContext`pointLocation2[$CellContext`t$$]}]}, {Black, Thick, 
+          Line[{{0, 0, 0}, 
+            $CellContext`pointLocation[$CellContext`t$$]}]}, {Black, Thick, 
+          Line[{
+            $CellContext`pointLocation2[$CellContext`t$$], 
+            $CellContext`pointLocation[$CellContext`t$$]}]}}], 
+      "Specifications" :> {{$CellContext`t$$, -0.5, 3.5, AnimationRate -> 0.4,
+          AnimationRunning -> False, 
+         AppearanceElements -> {
+          "ProgressSlider", "PlayPauseButton", "FasterSlowerButtons", 
+           "DirectionButton"}}}, 
+      "Options" :> {
+       ControlType -> Animator, AppearanceElements -> None, DefaultBaseStyle -> 
+        "Animate", DefaultLabelStyle -> "AnimateLabel", SynchronousUpdating -> 
+        True, ShrinkingDelay -> 10.}, "DefaultOptions" :> {}],
+     ImageSizeCache->{405.1, {226.99122050906345`, 232.61622050906345`}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Animate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Output",
+ CellChangeTimes->{{4.0058348665872407`*^9, 4.005834895144975*^9}, 
+   4.0058350149324393`*^9, 4.005835075344906*^9, {4.005835280791313*^9, 
+   4.005835329430911*^9}, 4.0058354297775755`*^9, 4.0058359812187023`*^9, {
+   4.0058360538667784`*^9, 4.005836107305933*^9}, 4.005873491607798*^9, {
+   4.005873532139606*^9, 4.005873550403288*^9}, 4.005874012738175*^9, 
+   4.005875745629405*^9},
+ CellLabel->"Out[77]=",ExpressionUUID->"1e235930-ab9d-4b50-b27c-8b8163362fba"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"Animate", "[", 
+  RowBox[{
+   RowBox[{"With", "[", "\[IndentingNewLine]", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{"p", "=", 
+        RowBox[{"pointLocation", "[", "t", "]"}]}], ",", 
+       RowBox[{"q", "=", 
+        RowBox[{"pointLocation2", "[", "t", "]"}]}], ",", 
+       RowBox[{"o", "=", 
+        RowBox[{"{", 
+         RowBox[{"0", ",", "0", ",", "0"}], "}"}]}], ",", 
+       RowBox[{"rotationAxis", "=", 
+        RowBox[{"rotAxis", "[", "t", "]"}]}]}], "}"}], ",", 
+     "\[IndentingNewLine]", 
+     RowBox[{"Graphics3D", "[", 
+      RowBox[{
+       RowBox[{"{", "\[IndentingNewLine]", 
+        RowBox[{
+         RowBox[{"{", 
+          RowBox[{"Gray", ",", 
+           RowBox[{"Opacity", "[", "0.06", "]"}], ",", 
+           RowBox[{"Sphere", "[", 
+            RowBox[{"o", ",", "1"}], "]"}]}], "}"}], ",", 
+         RowBox[{"{", 
+          RowBox[{"Gray", ",", "Thin", ",", 
+           RowBox[{"Arrow", "[", 
+            RowBox[{"{", 
+             RowBox[{"o", ",", 
+              RowBox[{"{", 
+               RowBox[{"1.15", ",", "0", ",", "0"}], "}"}]}], "}"}], "]"}], ",", 
+           RowBox[{"Arrow", "[", 
+            RowBox[{"{", 
+             RowBox[{"o", ",", 
+              RowBox[{"{", 
+               RowBox[{"0", ",", "1.15", ",", "0"}], "}"}]}], "}"}], "]"}], ",", 
+           RowBox[{"Arrow", "[", 
+            RowBox[{"{", 
+             RowBox[{"o", ",", 
+              RowBox[{"{", 
+               RowBox[{"0", ",", "0", ",", "1.15"}], "}"}]}], "}"}], "]"}]}], 
+          "}"}], ",", "\[IndentingNewLine]", 
+         RowBox[{"Text", "[", 
+          RowBox[{
+           RowBox[{"Style", "[", 
+            RowBox[{"\"\<x\>\"", ",", "14", ",", "Gray"}], "]"}], ",", 
+           RowBox[{"{", 
+            RowBox[{"1.22", ",", "0", ",", "0"}], "}"}]}], "]"}], ",", 
+         "\[IndentingNewLine]", 
+         RowBox[{"Text", "[", 
+          RowBox[{
+           RowBox[{"Style", "[", 
+            RowBox[{"\"\<y\>\"", ",", "14", ",", "Gray"}], "]"}], ",", 
+           RowBox[{"{", 
+            RowBox[{"0", ",", "1.22", ",", "0"}], "}"}]}], "]"}], ",", 
+         "\[IndentingNewLine]", 
+         RowBox[{"Text", "[", 
+          RowBox[{
+           RowBox[{"Style", "[", 
+            RowBox[{"\"\<z\>\"", ",", "14", ",", "Gray"}], "]"}], ",", 
+           RowBox[{"{", 
+            RowBox[{"0", ",", "0", ",", "1.22"}], "}"}]}], "]"}], ",", 
+         "\[IndentingNewLine]", "\[IndentingNewLine]", 
+         RowBox[{"{", 
+          RowBox[{"Orange", ",", "Thick", ",", "Dashed", ",", 
+           RowBox[{"Line", "[", 
+            RowBox[{"{", 
+             RowBox[{
+              RowBox[{
+               RowBox[{"-", "1.15"}], " ", "rotationAxis"}], ",", 
+              RowBox[{"1.15", " ", "rotationAxis"}]}], "}"}], "]"}]}], "}"}], 
+         ",", "\[IndentingNewLine]", "\[IndentingNewLine]", 
+         RowBox[{"{", 
+          RowBox[{"Red", ",", 
+           RowBox[{"Opacity", "[", "0.3", "]"}], ",", 
+           RowBox[{"Sphere", "[", 
+            RowBox[{"u1", ",", "0.045"}], "]"}]}], "}"}], ",", 
+         "\[IndentingNewLine]", 
+         RowBox[{"{", 
+          RowBox[{"Blue", ",", 
+           RowBox[{"Opacity", "[", "0.3", "]"}], ",", 
+           RowBox[{"Sphere", "[", 
+            RowBox[{"u2", ",", "0.045"}], "]"}]}], "}"}], ",", 
+         "\[IndentingNewLine]", "\[IndentingNewLine]", 
+         RowBox[{"{", 
+          RowBox[{"Red", ",", 
+           RowBox[{"Opacity", "[", "0.65", "]"}], ",", "Thick", ",", 
+           RowBox[{"Line", "[", 
+            RowBox[{"pointLocation", "/@", 
+             RowBox[{"Subdivide", "[", 
+              RowBox[{"0", ",", "t", ",", "150"}], "]"}]}], "]"}]}], "}"}], ",",
+          "\[IndentingNewLine]", 
+         RowBox[{"{", 
+          RowBox[{"Blue", ",", 
+           RowBox[{"Opacity", "[", "0.65", "]"}], ",", "Thick", ",", 
+           RowBox[{"Line", "[", 
+            RowBox[{"pointLocation2", "/@", 
+             RowBox[{"Subdivide", "[", 
+              RowBox[{"0", ",", "t", ",", "150"}], "]"}]}], "]"}]}], "}"}], ",",
+          "\[IndentingNewLine]", "\[IndentingNewLine]", 
+         RowBox[{"{", 
+          RowBox[{"LightBlue", ",", 
+           RowBox[{"Opacity", "[", "0.35", "]"}], ",", 
+           RowBox[{"EdgeForm", "[", "None", "]"}], ",", 
+           RowBox[{"Polygon", "[", 
+            RowBox[{"{", 
+             RowBox[{"o", ",", "p", ",", "q"}], "}"}], "]"}]}], "}"}], ",", 
+         "\[IndentingNewLine]", "\[IndentingNewLine]", 
+         RowBox[{"{", 
+          RowBox[{"Red", ",", 
+           RowBox[{"Tube", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"o", ",", "p"}], "}"}], ",", "0.012"}], "]"}]}], "}"}], 
+         ",", 
+         RowBox[{"{", 
+          RowBox[{"Blue", ",", 
+           RowBox[{"Tube", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"o", ",", "q"}], "}"}], ",", "0.012"}], "]"}]}], "}"}], 
+         ",", 
+         RowBox[{"{", 
+          RowBox[{"Black", ",", 
+           RowBox[{"Tube", "[", 
+            RowBox[{
+             RowBox[{"{", 
+              RowBox[{"p", ",", "q"}], "}"}], ",", "0.008"}], "]"}]}], "}"}], 
+         ",", "\[IndentingNewLine]", "\[IndentingNewLine]", 
+         RowBox[{"{", 
+          RowBox[{"Black", ",", 
+           RowBox[{"Sphere", "[", 
+            RowBox[{"o", ",", "0.025"}], "]"}]}], "}"}], ",", 
+         "\[IndentingNewLine]", 
+         RowBox[{"{", 
+          RowBox[{"Red", ",", 
+           RowBox[{"Sphere", "[", 
+            RowBox[{"p", ",", "0.035"}], "]"}]}], "}"}], ",", 
+         "\[IndentingNewLine]", 
+         RowBox[{"{", 
+          RowBox[{"Blue", ",", 
+           RowBox[{"Sphere", "[", 
+            RowBox[{"q", ",", "0.035"}], "]"}]}], "}"}]}], "}"}], ",", 
+       "\[IndentingNewLine]", "\[IndentingNewLine]", 
+       RowBox[{"Boxed", "->", "False"}], ",", 
+       RowBox[{"Axes", "->", "False"}], ",", 
+       RowBox[{"PlotRange", "->", 
+        RowBox[{"ConstantArray", "[", 
+         RowBox[{
+          RowBox[{"{", 
+           RowBox[{
+            RowBox[{"-", "1.3"}], ",", "1.3"}], "}"}], ",", "3"}], "]"}]}], ",", 
+       RowBox[{"SphericalRegion", "->", "True"}], ",", 
+       RowBox[{"ViewPoint", "->", 
+        RowBox[{"{", 
+         RowBox[{"2.6", ",", 
+          RowBox[{"-", "0.7"}], ",", "1.7"}], "}"}]}], ",", 
+       RowBox[{"ViewVertical", "->", 
+        RowBox[{"{", 
+         RowBox[{"0", ",", "0", ",", "1"}], "}"}]}], ",", 
+       RowBox[{"Lighting", "->", "\"\<Neutral\>\""}], ",", 
+       RowBox[{"ImageSize", "->", "550"}]}], "]"}]}], "]"}], ",", 
+   "\[IndentingNewLine]", 
+   RowBox[{"{", 
+    RowBox[{"t", ",", "0", ",", "3.5"}], "}"}], ",", 
+   RowBox[{"AnimationRate", "->", "0.4"}], ",", 
+   RowBox[{"AnimationRunning", "->", "False"}]}], "]"}]], "Input",
+ CellChangeTimes->{{4.005835588981872*^9, 4.0058355889828715`*^9}, {
+  4.0058356249017706`*^9, 4.0058358258489237`*^9}, {4.0058358874240727`*^9, 
+  4.005835940686598*^9}, {4.0058359910452833`*^9, 4.005836035725046*^9}, {
+  4.005873601323662*^9, 4.005873611812306*^9}, {4.005874243204131*^9, 
+  4.005874244806271*^9}},
+ CellLabel->"In[78]:=",ExpressionUUID->"d270f49b-e029-4c78-9498-4fa0e4e7d014"],
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`t$$ = 3.2253372192382814`, Typeset`show$$ = 
+    True, Typeset`bookmarkList$$ = {}, Typeset`bookmarkMode$$ = "Menu", 
+    Typeset`animator$$, Typeset`animvar$$ = 1, Typeset`name$$ = 
+    "\"untitled\"", Typeset`specs$$ = {{
+      Hold[$CellContext`t$$], 0, 3.5, ControlType -> Animator}}, 
+    Typeset`size$$ = {550., {272.1875, 277.8125}}, Typeset`update$$ = 0, 
+    Typeset`initDone$$, Typeset`skipInitDone$$ = True, 
+    Typeset`keyframeActionsQ$$ = False, Typeset`keyframeList$$ = {}}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, "Variables" :> {$CellContext`t$$ = 0}, 
+      "ControllerVariables" :> {}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$, Typeset`keyframeActionsQ$$, 
+        Typeset`keyframeList$$}, "Body" :> 
+      With[{$CellContext`p$ = $CellContext`pointLocation[$CellContext`t$$], \
+$CellContext`q$ = $CellContext`pointLocation2[$CellContext`t$$], \
+$CellContext`o$ = {0, 0, 
+          0}, $CellContext`rotationAxis$ = \
+$CellContext`rotAxis[$CellContext`t$$]}, 
+        Graphics3D[{{Gray, 
+           Opacity[0.06], 
+           Sphere[$CellContext`o$, 1]}, {Gray, Thin, 
+           Arrow[{$CellContext`o$, {1.15, 0, 0}}], 
+           Arrow[{$CellContext`o$, {0, 1.15, 0}}], 
+           Arrow[{$CellContext`o$, {0, 0, 1.15}}]}, 
+          Text[
+           Style["x", 14, Gray], {1.22, 0, 0}], 
+          Text[
+           Style["y", 14, Gray], {0, 1.22, 0}], 
+          Text[
+           Style["z", 14, Gray], {0, 0, 1.22}], {Orange, Thick, Dashed, 
+           
+           Line[{(-1.15) $CellContext`rotationAxis$, 
+             1.15 $CellContext`rotationAxis$}]}, {Red, 
+           Opacity[0.3], 
+           Sphere[$CellContext`u1, 0.045]}, {Blue, 
+           Opacity[0.3], 
+           Sphere[$CellContext`u2, 0.045]}, {Red, 
+           Opacity[0.65], Thick, 
+           Line[
+            Map[$CellContext`pointLocation, 
+             Subdivide[0, $CellContext`t$$, 150]]]}, {Blue, 
+           Opacity[0.65], Thick, 
+           Line[
+            Map[$CellContext`pointLocation2, 
+             Subdivide[0, $CellContext`t$$, 150]]]}, {LightBlue, 
+           Opacity[0.35], 
+           EdgeForm[None], 
+           Polygon[{$CellContext`o$, $CellContext`p$, $CellContext`q$}]}, {
+          Red, 
+           Tube[{$CellContext`o$, $CellContext`p$}, 0.012]}, {Blue, 
+           Tube[{$CellContext`o$, $CellContext`q$}, 0.012]}, {Black, 
+           Tube[{$CellContext`p$, $CellContext`q$}, 0.008]}, {Black, 
+           Sphere[$CellContext`o$, 0.025]}, {Red, 
+           Sphere[$CellContext`p$, 0.035]}, {Blue, 
+           Sphere[$CellContext`q$, 0.035]}}, Boxed -> False, Axes -> False, 
+         PlotRange -> ConstantArray[{-1.3, 1.3}, 3], SphericalRegion -> True, 
+         ViewPoint -> {2.6, -0.7, 1.7}, ViewVertical -> {0, 0, 1}, Lighting -> 
+         "Neutral", ImageSize -> 550]], 
+      "Specifications" :> {{$CellContext`t$$, 0, 3.5, AnimationRate -> 0.4, 
+         AnimationRunning -> False, 
+         AppearanceElements -> {
+          "ProgressSlider", "PlayPauseButton", "FasterSlowerButtons", 
+           "DirectionButton"}}}, 
+      "Options" :> {
+       ControlType -> Animator, AppearanceElements -> None, DefaultBaseStyle -> 
+        "Animate", DefaultLabelStyle -> "AnimateLabel", SynchronousUpdating -> 
+        True, ShrinkingDelay -> 10.}, "DefaultOptions" :> {}],
+     ImageSizeCache->{595.0999999999999, {306.6875, 312.3125}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Animate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Output",
+ CellChangeTimes->{
+  4.0058355928967447`*^9, 4.005835768055563*^9, 4.0058358265528135`*^9, {
+   4.00583588778091*^9, 4.0058359149751177`*^9}, {4.0058359913982673`*^9, 
+   4.0058360358805676`*^9}, 4.005873568065276*^9, 4.005873613279229*^9, 
+   4.005874026524387*^9, 4.0058742453698874`*^9, 4.005874320772793*^9, 
+   4.0058756782883244`*^9, 4.0058757456875877`*^9},
+ CellLabel->"Out[78]=",ExpressionUUID->"70b36add-a6fa-40cf-924e-5ce82e350611"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData["u1"], "Input",
+ CellChangeTimes->{{4.005835870878623*^9, 4.00583587097377*^9}},
+ CellLabel->"In[79]:=",ExpressionUUID->"46848047-ccd8-4161-b387-3d43f20ba52e"],
+
+Cell[BoxData[
+ RowBox[{"{", 
+  RowBox[{"0.27`", ",", 
+   RowBox[{"-", "0.15`"}], ",", 
+   RowBox[{"-", "0.9511046209539727`"}]}], "}"}]], "Output",
+ CellChangeTimes->{4.0058358712860126`*^9, 4.0058757457562723`*^9},
+ CellLabel->"Out[79]=",ExpressionUUID->"05776c63-709b-497a-aaf3-363aefff7554"]
+}, Open  ]]
+},
+WindowSize->{979.5, 768.75},
+WindowMargins->{{Automatic, -981.75}, {Automatic, -22.5}},
+FrontEndVersion->"15.0 for Linux x86 (64-bit) (May 19, 2026)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"ea3fa0ec-1c4e-49d5-a1e7-ec6e23a19637"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[554, 20, 473, 13, 35, "Input",ExpressionUUID->"d2ed0716-4d22-4169-9be6-c69c4dc5c117"],
+Cell[1030, 35, 745, 19, 100, "Input",ExpressionUUID->"62024bd0-44a7-49eb-be0e-95cf52d140cf"],
+Cell[CellGroupData[{
+Cell[1800, 58, 489, 12, 29, "Input",ExpressionUUID->"3a4a86da-6a7d-4d61-9688-a5054b3aad89"],
+Cell[2292, 72, 374, 8, 34, "Output",ExpressionUUID->"72baeec6-fe27-4ba9-9c88-47ff8e19dfed"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[2703, 85, 174, 2, 29, "Input",ExpressionUUID->"36eafa6c-6280-4c63-9075-87f94e4c36e6"],
+Cell[2880, 89, 341, 7, 33, "Output",ExpressionUUID->"e97009cd-87cf-4b2a-a457-f3afc407c9b2"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[3258, 101, 525, 13, 29, "Input",ExpressionUUID->"1b3736ae-4475-402c-8473-a7ed1f31bb84"],
+Cell[3786, 116, 381, 7, 33, "Output",ExpressionUUID->"5b8bfd6b-8cad-4631-9cf0-f820e454c7de"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[4204, 128, 755, 19, 29, "Input",ExpressionUUID->"9afa5f94-5973-41ea-8466-a32ce7c78576"],
+Cell[4962, 149, 314, 7, 33, "Output",ExpressionUUID->"cd433ec7-34d4-4796-b6dd-85f69a0add8b"]
+}, Open  ]],
+Cell[5291, 159, 3582, 92, 189, "Input",ExpressionUUID->"231a00d1-b6b0-44fa-b901-796637fce52d"],
+Cell[8876, 253, 3399, 92, 169, "Input",ExpressionUUID->"72a21880-05a0-481c-aa80-b081bac3eceb"],
+Cell[12278, 347, 3108, 82, 169, "Input",ExpressionUUID->"d22e6e6e-4cbe-44cf-9b5e-ecc626b096a0"],
+Cell[15389, 431, 551, 10, 49, "Input",ExpressionUUID->"d7d54997-37d5-425a-b392-1756a0f175be"],
+Cell[15943, 443, 789, 17, 49, "Input",ExpressionUUID->"c9d180a9-c38a-46aa-afd8-d3becbab149a"],
+Cell[CellGroupData[{
+Cell[16757, 464, 282, 5, 29, "Input",ExpressionUUID->"d1d084d9-a6b3-4d70-a91d-960df7b8ec43"],
+Cell[17042, 471, 328, 6, 33, "Output",ExpressionUUID->"bf1c228b-6721-47ac-8ec1-c937bee0ac6b"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[17407, 482, 3233, 79, 269, "Input",ExpressionUUID->"e5e1c6e1-3a09-4e85-a61a-67a54168463e"],
+Cell[20643, 563, 3383, 67, 476, "Output",ExpressionUUID->"1e235930-ab9d-4b50-b27c-8b8163362fba"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[24063, 635, 7164, 174, 570, "Input",ExpressionUUID->"d270f49b-e029-4c78-9498-4fa0e4e7d014"],
+Cell[31230, 811, 4514, 91, 636, "Output",ExpressionUUID->"70b36add-a6fa-40cf-924e-5ce82e350611"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[35781, 907, 172, 2, 29, "Input",ExpressionUUID->"46848047-ccd8-4161-b387-3d43f20ba52e"],
+Cell[35956, 911, 294, 6, 33, "Output",ExpressionUUID->"05776c63-709b-497a-aaf3-363aefff7554"]
+}, Open  ]]
+}
+]
+*)
+
